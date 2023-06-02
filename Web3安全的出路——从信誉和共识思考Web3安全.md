@@ -30,22 +30,19 @@
 
 近期零时科技也发布了一份《2022年全球Web3行业安全研究报告》，其中对2021年和2022年的全球Web3安全事件进行了统计分析。报告显示，从2021年到2022年，Web3全年安全事件的数量额损失金额都在增加，并且能够统计的损失金额已经超过了101亿美元。
 
-![Untitled](Web3%E5%AE%89%E5%85%A8%E7%9A%84%E5%87%BA%E8%B7%AF%E2%80%94%E2%80%94%E4%BB%8E%E4%BF%A1%E8%AA%89%E5%92%8C%E5%85%B1%E8%AF%86%E6%80%9D%E8%80%83Web3%E5%AE%89%E5%85%A8%209f4f716ede274fb89fb2df2fefb95ac5/Untitled.png)
+![image](https://github.com/YouthSake/Thought/assets/132080519/84e8651c-083e-4fda-9bf9-3ca04a42a4d4)
 
 并且据零时科技数据统计，2022年全球Web3生态六大主要赛道中：公链发生安全事件10起，共计损失约1.57亿美元；跨链桥发生安全事件14起，共计损失13.38亿美元；交易所发生安全事件19起，共计损失11.92亿美元；钱包发生安全事件25起，共计损失6.93亿美元；DeFi发生安全事件25起，共计损失5.93亿美元；NFT发生安全事件44起，损失超4256万美元。
 
 从主要赛道发生的安全事件数量来看，NFT安全事件最多，这和它成为2022业界追捧的热门赛道脱不开关系。另一方面，由于进入Web3行业人数的增多，钱包和DeFi成为安全事件的重灾区。从损失金额看，跨链桥位列第一，遭受损失最大。
 
-![Untitled](Web3%E5%AE%89%E5%85%A8%E7%9A%84%E5%87%BA%E8%B7%AF%E2%80%94%E2%80%94%E4%BB%8E%E4%BF%A1%E8%AA%89%E5%92%8C%E5%85%B1%E8%AF%86%E6%80%9D%E8%80%83Web3%E5%AE%89%E5%85%A8%209f4f716ede274fb89fb2df2fefb95ac5/Untitled%201.png)
+![image](https://github.com/YouthSake/Thought/assets/132080519/557823c8-77e6-42c7-a1f7-14207d57d914)
 
 Web3技术的发展给互联网带来了前所未有的变革，它的去中心化架构让人们对互联网的未来重新充满了期待。我相信Web3的探索者们进入到这个世界是希望能够更加自由地去体验互联网的魅力，但如果这个世界一直都是一个危险的蛮荒之地的话，这将会让更多原有的Web3用户退出这个世界（多个被盗的老玩家宣布退圈）并阻碍新的用户加入进来。因此，**安全对于Web3的发展来说是不可或缺的。**幸运的是，Web3这一路的发展也有着许多的能人志士在维护着当下Web3的安全，他们也因此取得了一定的成功。
 
 # 二、当下Web3安全赛道格局
-
-![Untitled](Web3%E5%AE%89%E5%85%A8%E7%9A%84%E5%87%BA%E8%B7%AF%E2%80%94%E2%80%94%E4%BB%8E%E4%BF%A1%E8%AA%89%E5%92%8C%E5%85%B1%E8%AF%86%E6%80%9D%E8%80%83Web3%E5%AE%89%E5%85%A8%209f4f716ede274fb89fb2df2fefb95ac5/Untitled%202.png)
-
-![Untitled](Web3%E5%AE%89%E5%85%A8%E7%9A%84%E5%87%BA%E8%B7%AF%E2%80%94%E2%80%94%E4%BB%8E%E4%BF%A1%E8%AA%89%E5%92%8C%E5%85%B1%E8%AF%86%E6%80%9D%E8%80%83Web3%E5%AE%89%E5%85%A8%209f4f716ede274fb89fb2df2fefb95ac5/Untitled%203.png)
-
+![xrll8Ap3ERpxJDLdcVaE0](https://github.com/YouthSake/Thought/assets/132080519/e1847d74-3aed-40c0-9c13-74f04e9f52d2)
+![qxES1SX3rZi7ADgt4cZj7](https://github.com/YouthSake/Thought/assets/132080519/75c955c5-23c8-4e5d-8c4d-7f42fac3aeb5)
 自 2020 年 DeFi（去中心化金融）爆发，Web3 安全公司的业务水涨船高，2021 年 CertiK 迅速成为了 Web3 安全领域的全球第一。据 CoinMarketCap 数据，在所有经安全审计的 DeFi 项目中，**CertiK 的市占率达 70%。**通过上图的统计数据也可以看到，Certik 一共审计了3,700+项目，远远超过同行，慢雾紧随其后，其次是Hacken。同时我们也可以发现，所有这些安全公司审计过的项目都有出现问题的，并且Certik出现的数量最多，比例达到了0.9%。**相比之下，慢雾的审计服务算是最安全的，但是也难免出现问题。**
 
 这些安全公司算是Web3领域最大的几家公司了，他们也基本都是ToB的公司，他们赚钱的业务主要是合约审计，反洗钱等。在ToC方面，似乎这些安全公司并没有找到非常好的能够商业化的业务和方案。通过市场调查发现，目前从事ToC业务的安全公司主要有GoPlus、Scam Sniffer、PeckSheild Alert、Revoke.cash等。他们所做的业务包括以数据 API 的方式接入 Web3 应用，覆盖用户的风险场景，实时识别用户可能遇到的资产或行为风险，例如检测Token的合约，检测钱包的授权，还包括基于用户使用场景的防钓鱼网站、钓鱼邮件、社群诈骗等。
@@ -85,8 +82,11 @@ Web3技术的发展给互联网带来了前所未有的变革，它的去中心�
 说了这么多，最后夹带一点私货。我们所构建的该安全协议名为Gotham3，就像慢雾把Web3比作黑暗森林一样，我们认为Web3更像一个危机四伏、乱象丛生、难以治理的哥谭镇。**要让Web3的世界变得更好，变得更加安全，不仅需要“蝙蝠侠”，更需要每一个身在其中的人一起参与治理。**以下是Gotham3协议的一些介绍资料：
 
 官网：[https://gotham3.io/](https://gotham3.io/)
+
 白皮书：[https://docs.gotham3.io/](https://docs.gotham3.io/)
+
 DECK：[https://docsend.com/view/sxu4w5fntvrvmnsf](https://docsend.com/view/sxu4w5fntvrvmnsf)
+
 Alpha产品：[https://gotham3.io/alpha/](https://gotham3.io/alpha/)
 
 目前Gotham3已经成为了Scroll的生态合作项目，我们Alpha版本的合约也部署在了Scroll的测试网上，欢迎大家一起参与体验！也欢迎大家加入我们的Discord社区：[https://discord.com/invite/QSr8EB5bzd](https://discord.com/invite/QSr8EB5bzd)，让我们一起秉承Web3的精神来治理Web3安全吧！
